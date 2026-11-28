@@ -57,7 +57,12 @@ To flash the Gateway, you need to hold down its BOOT button while you plug it in
 ??? warning "Beta firmware (for testers)"
     Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. **If you're setting up your Gateway for the first time, use the regular install button above.**
 
-    **Current beta: 1.3.3.** Adds a **Mounting** setting for each sensor, for doorways taller than a standard door: **Standard (6'8" door)**, **7 ft door**, **8 ft door**, and **Custom (advanced)**. Also fixes sensors that stop reporting after your router changes its Wi-Fi channel, until the Gateway is restarted.
+    **Current beta: 1.3.8.** Adds a **Mounting** setting for each sensor, for doorways taller than a standard door: **Standard (6'8" door)**, **7 ft door**, **8 ft door**, **Auto (overhead)**, and **Custom (advanced)**.
+
+    - **Auto (overhead):** the Gateway measures the distance from the sensor to the floor and sets it up for you. While it's measuring, walk through the doorway a few times (a Hardwired sensor finishes on its own within a few minutes). If you move the sensor, click **Recalibrate**.
+    - **Router channel fix:** sensors keep working when your router changes its Wi-Fi channel. Before, they stopped reporting until the Gateway was restarted.
+    - **Adding back a removed sensor:** after you remove a sensor, click **Enable Pairing** and walk under it about 5 times. It rejoins as a new sensor.
+    - **Home Assistant:** the room count buttons are now named **Adjust Up** and **Adjust Down**. Buttons that are already set up keep their old names.
 
     !!! danger "Put your Gateway and all your sensors on the beta together"
         A beta Gateway doesn't work with sensors on the regular firmware, and a regular Gateway doesn't work with beta sensors. If you install the beta on your Gateway, install it on **every** sensor too. See [Sensor Flashing](./sensor-flashing.md).
