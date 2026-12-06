@@ -60,7 +60,7 @@ You don't need to open the case to flash the sensor. The BOOT button sits under 
 ??? warning "Beta firmware (for testers)"
     Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. **If you're setting up your sensor for the first time, use the regular install button above.**
 
-    **Current beta:** lets you set the sensor's detection distance from the Gateway, for doorways taller than a standard door.
+    **Current beta:** Battery-Powered **0x20** and Hardwired **0x8D**. See what's in the [Battery-Powered beta](../updates/battery-beta.md) and the [Hardwired beta](../updates/hardwired-beta.md).
 
     !!! danger "Put your Gateway and all your sensors on the beta together"
         A beta sensor doesn't work with a Gateway on the regular firmware, and a regular sensor doesn't work with a beta Gateway. Install the beta on your Gateway from the [Gateway Flashing](./gateway-flashing.md) page, and on **every** sensor.

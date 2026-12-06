@@ -29,6 +29,8 @@ theme:
     - search.suggest
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - javascripts/external-links.js
 validation:
   omitted_files: warn
   absolute_links: warn
@@ -85,5 +87,16 @@ nav:
       - "Step 3: Mounting": crosswalk/sensor-install.md
       - Troubleshooting: crosswalk/sensor-troubleshooting.md
       - Hardware & Pinout: crosswalk/sensor-hardware.md
+  - Updates:
+      - Latest Versions: updates/index.md
+      - Crosswalk Gateway:
+          - "1.3.8 (Beta)": updates/gateway-beta.md
+          - "1.2.13": updates/gateway-1-2-13.md
+      - Battery-Powered Sensor:
+          - "0x20 (Beta)": updates/battery-beta.md
+          - "0x1A": updates/battery-0x1a.md
+      - Hardwired Sensor:
+          - "0x8D (Beta)": updates/hardwired-beta.md
+          - "0x8A": updates/hardwired-0x8a.md
   - Support: support.md
-  - apexsensorlabs.com: https://apexsensorlabs.com
+  - Main Website: https://apexsensorlabs.com
