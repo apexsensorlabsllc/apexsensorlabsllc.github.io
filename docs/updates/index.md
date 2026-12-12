@@ -6,7 +6,7 @@ What's new in each version of the Crosswalk Gateway and Crosswalk Sensor firmwar
 | :--- | :--- | :--- |
 | **Crosswalk Gateway** | [1.2.13](./gateway-1-2-13.md) | [1.3.8](./gateway-beta.md) |
 | **Battery-Powered Sensor** | [0x1A](./battery-0x1a.md) | [0x20](./battery-beta.md) |
-| **Hardwired Sensor** | [0x8A](./hardwired-0x8a.md) | [0x8D](./hardwired-beta.md) |
+| **Hardwired Sensor** | [0x8A](./hardwired-0x8a.md) | [0x8E](./hardwired-beta.md) |
 
 !!! warning "Regular and beta don't mix"
     The Gateway and all your sensors must be on the **regular** firmware, or **all** on the **beta**. A beta Gateway doesn't work with regular sensors, and a regular Gateway doesn't work with beta sensors.

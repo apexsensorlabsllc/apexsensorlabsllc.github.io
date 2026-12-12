@@ -96,7 +96,7 @@ nav:
           - "0x20 (Beta)": updates/battery-beta.md
           - "0x1A": updates/battery-0x1a.md
       - Hardwired Sensor:
-          - "0x8D (Beta)": updates/hardwired-beta.md
+          - "0x8E (Beta)": updates/hardwired-beta.md
           - "0x8A": updates/hardwired-0x8a.md
   - Support: support.md
   - Main Website: https://apexsensorlabs.com

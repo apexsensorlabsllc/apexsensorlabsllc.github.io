@@ -1,6 +1,6 @@
 {
   "name": "Crosswalk Sensor (Hardwired, Beta)",
-  "version": "0x8D-beta",
+  "version": "0x8E-beta",
   "builds": [
     {
       "chipFamily": "ESP32-C6",

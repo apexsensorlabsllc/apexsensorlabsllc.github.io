@@ -1,6 +1,6 @@
 # Crosswalk Gateway Beta
 
-**Current beta: 1.3.8** · Works with Battery-Powered sensor beta **0x20** and Hardwired sensor beta **0x8D**
+**Current beta: 1.3.8** · Works with Battery-Powered sensor beta **0x20** and Hardwired sensor beta **0x8E**
 
 Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. Install it from the **Beta firmware** section of [Gateway Flashing](../crosswalk/gateway-flashing.md), and put **all** your sensors on the beta too.
 

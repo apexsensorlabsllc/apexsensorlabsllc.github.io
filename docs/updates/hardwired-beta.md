@@ -1,10 +1,15 @@
 # Hardwired Sensor Beta
 
-**Current beta: 0x8D** · Works with Gateway beta **1.3.8**
+**Current beta: 0x8E** · Works with Gateway beta **1.3.8**
 
 Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. Install it from the **Beta firmware** section of [Sensor Flashing](../crosswalk/sensor-flashing.md), and put your Gateway on the beta too.
 
 ---
+
+## 0x8E · 12 December 2026
+
+- **Fewer missed counts:** fixes the distance sensors occasionally stopping for a moment, which could make the sensor miss people.
+- **Both sides at once:** counts someone even when both halves of the sensor see them at the same moment.
 
 ## 0x8D · 22 November 2026
 
@@ -19,5 +24,5 @@ Beta firmware lets you try new features before they're released. It's still bein
 
 ## Known Issues
 
-- **Not yet in this beta:** the counting improvements in the Battery-Powered beta 0x1F and 0x20 haven't been added to the Hardwired beta yet.
+- **Stepping in and backing out:** someone who steps under the sensor and then backs out may be counted.
 - **People walking very close together:** two people in contact may count as one.
