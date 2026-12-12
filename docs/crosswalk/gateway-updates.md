@@ -3,7 +3,7 @@
 Your Crosswalk Gateway updates itself over your home network. You do not need to plug it back into a computer or use the install button again.
 
 !!! info "Current Version"
-    The latest Gateway firmware is **1.2.13**. Your Gateway shows the version it is currently running on the dashboard. See [what's new in 1.2.13](../updates/gateway-1-2-13.md).
+    The latest Gateway firmware is **1.3.8**. Your Gateway shows the version it is currently running on the dashboard. See [what's new in 1.3.8](../updates/gateway-1-3-8.md).
 
 ---
 
@@ -47,12 +47,9 @@ Crosswalk sensors do **not** update over the air. To update a sensor, connect it
 
 ## Beta Firmware
 
-Want to try new features early? Beta firmware is available for the Gateway and both sensor versions. See what's in each beta on the [Updates](../updates/index.md) page. It's installed over USB from the **Beta firmware** section at the bottom of the [Gateway Flashing](./gateway-flashing.md) and [Sensor Flashing](./sensor-flashing.md) pages. It's never sent to your Gateway automatically.
+Want to try new sensor features early? Beta firmware is available for the Hardwired sensor. See [what's in the Hardwired beta](../updates/hardwired-beta.md). It's installed over USB from the **Beta firmware** section at the bottom of the [Sensor Flashing](./sensor-flashing.md) page.
 
-The Gateway and sensors must **all** be on the beta, or **all** on the regular firmware. They don't work together when mixed.
-
-!!! warning "On the beta? Read this before clicking Install Update"
-    A Gateway running beta firmware will show **"Update available: 1.2.13"**. That's the regular release, not a newer version. Clicking **Install Update** takes your Gateway off the beta, and your beta sensors will stop working with it until you reinstall the regular firmware on them too. To stop the message appearing, untick **Auto-check for updates** in the **Firmware** section of **Settings**.
+There's no Gateway or Battery-Powered sensor beta at the moment. Gateway 1.3.8 works with both regular and beta sensors.
 
 ---
 

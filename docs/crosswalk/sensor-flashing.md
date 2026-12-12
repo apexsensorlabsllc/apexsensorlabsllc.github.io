@@ -60,32 +60,20 @@ You don't need to open the case to flash the sensor. The BOOT button sits under 
 ??? warning "Beta firmware (for testers)"
     Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. **If you're setting up your sensor for the first time, use the regular install button above.**
 
-    **Current beta:** Battery-Powered **0x20** and Hardwired **0x8E**. See what's in the [Battery-Powered beta](../updates/battery-beta.md) and the [Hardwired beta](../updates/hardwired-beta.md).
+    **Current beta:** Hardwired **0x8E**. See [what's in the Hardwired beta](../updates/hardwired-beta.md). There's no Battery-Powered beta at the moment.
 
-    !!! danger "Put your Gateway and all your sensors on the beta together"
-        A beta sensor doesn't work with a Gateway on the regular firmware, and a regular sensor doesn't work with a beta Gateway. Install the beta on your Gateway from the [Gateway Flashing](./gateway-flashing.md) page, and on **every** sensor.
+    !!! info "Update your Gateway first"
+        The beta's **Mounting** settings need Gateway **1.3.8** or newer. See [Updating Firmware](./gateway-updates.md).
 
-    To install it, follow the same steps above, but choose the tab that matches your sensor and click its beta button in step 2 instead:
+    To install it on a **Hardwired** sensor, follow the same steps above, but click this button in step 2 instead:
 
-    === "Battery-Powered"
+    <div align="center">
+        <esp-web-install-button manifest="../cw-hw-beta-manifest.json">
+            <button slot="activate" class="md-button">Install Crosswalk Sensor (Hardwired, Beta)</button>
+        </esp-web-install-button>
+    </div>
 
-        <div align="center">
-            <esp-web-install-button manifest="../sensor-beta-manifest.json">
-                <button slot="activate" class="md-button">Install Crosswalk Sensor (Beta)</button>
-            </esp-web-install-button>
-        </div>
-
-    === "Hardwired"
-
-        <div align="center">
-            <esp-web-install-button manifest="../cw-hw-beta-manifest.json">
-                <button slot="activate" class="md-button">Install Crosswalk Sensor (Hardwired, Beta)</button>
-            </esp-web-install-button>
-        </div>
-
-    Just like the regular firmware, make sure you pick the version that matches your sensor.
-
-    **Going back to the regular firmware:** Connect each sensor to your computer again and use the regular install button above. Sensors don't update on their own, so they stay on the beta until you do. Put your Gateway back on the regular firmware too (see [Gateway Flashing](./gateway-flashing.md)).
+    **Going back to the regular firmware:** Connect each sensor to your computer again and use the regular install button above. Sensors don't update on their own, so they stay on the beta until you do.
 
 ---
 

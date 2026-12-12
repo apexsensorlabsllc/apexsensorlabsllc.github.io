@@ -1,8 +1,8 @@
 # Hardwired Sensor Beta
 
-**Current beta: 0x8E** · Works with Gateway beta **1.3.8**
+**Current beta: 0x8E** · Works with Gateway [1.3.8](./gateway-1-3-8.md)
 
-Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. Install it from the **Beta firmware** section of [Sensor Flashing](../crosswalk/sensor-flashing.md), and put your Gateway on the beta too.
+Beta firmware lets you try new features before they're released. It's still being tested, so it may have bugs. Install it from the **Beta firmware** section of [Sensor Flashing](../crosswalk/sensor-flashing.md). The **Mounting** settings need Gateway 1.3.8 or newer.
 
 ---
 

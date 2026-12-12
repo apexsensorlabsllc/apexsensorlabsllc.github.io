@@ -1,6 +1,6 @@
 # Hardwired Sensor 0x8A
 
-**Regular release** · Released 1 November 2026 · Works with Gateway **1.2.13**
+**Regular release** · Released 1 November 2026 · Works with Gateway **1.3.8** and **1.2.13**
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "name": "Apex Crosswalk",
-  "version": "0x1A",
+  "version": "0x20",
   "builds": [
     {
       "chipFamily": "ESP32-C6",

@@ -1,6 +1,6 @@
 # Crosswalk Gateway 1.2.13
 
-**Regular release** · Released 17 November 2026 · Works with Battery-Powered sensor **0x1A** and Hardwired sensor **0x8A**
+**Previous release** · Replaced by [1.3.8](./gateway-1-3-8.md) · Released 17 November 2026 · Works with Battery-Powered sensor **0x1A** and Hardwired sensor **0x8A**
 
 ---
 
@@ -16,11 +16,5 @@
 
 ## Known Issues
 
-- **Sensors can stop reporting after your router changes Wi-Fi channel.** Restart the Gateway to fix it. See [Sensors Stopped Reporting](../crosswalk/gateway-troubleshooting.md#sensors-stopped-reporting). Fixed in the [beta](./gateway-beta.md).
-- **A sensor you remove from the dashboard can't be added back.** If you need to add one back, contact [support](../support.md). Fixed in the [beta](./gateway-beta.md).
-
----
-
-## How to Install
-
-Your Gateway installs regular versions over your home network. See [Updating Firmware](../crosswalk/gateway-updates.md).
+- **Sensors can stop reporting after your router changes Wi-Fi channel.** Restart the Gateway to fix it. See [Sensors Stopped Reporting](../crosswalk/gateway-troubleshooting.md#sensors-stopped-reporting). Fixed in [1.3.8](./gateway-1-3-8.md).
+- **A sensor you remove from the dashboard can't be added back.** If you need to add one back, contact [support](../support.md). Fixed in [1.3.8](./gateway-1-3-8.md).
